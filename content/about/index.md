@@ -9,8 +9,8 @@ title = "About"
 showpagemeta = false
 +++
 
-# Hello, I’m John Chaplin!
+# Hello, I'm John Chaplin!
 
-Currently @[NoviLabs](https://novilabs.com/) applying the latest in ML on O&G problems. Investing in RE and O&G interests.
+Founder & Managing Partner @[Olorin Capital](https://www.olorinscap.com/) — a private family office delivering investment and advisory services across real estate, energy, and emerging ventures.
 
-Past-life: Consultant @[SEC](https://schaperintl.com/), Investment Banker @[BAML](https://www.bofaml.com/content/boaml/en_us/home.html) & @[MS](https://www.morganstanley.com/)
+Previously VP of Commercial @[Last Energy](https://www.lastenergy.com/), where I led global commercial operations, raised over $80M in funding, and advanced micro nuclear power projects across five countries. Before that, Technical Advisor @[Novi Labs](https://novilabs.com/), Consultant @[SEC](https://schaperintl.com/), and Investment Banker @[BAML](https://www.bofaml.com/content/boaml/en_us/home.html) & @[MS](https://www.morganstanley.com/).
