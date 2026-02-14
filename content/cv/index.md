@@ -10,16 +10,40 @@ showpagemeta = false
 +++
 
 # WORK EXPERIENCE
-	
+
+**Olorin Capital**
+
+**Founder & Managing Partner**
+
+*2025 – Present*
+* Founded private family office delivering comprehensive investment and advisory services across real estate, energy, and emerging ventures
+* Combine deep sector expertise with patient capital to build lasting value through direct investments, strategic partnerships, and advisory services
+* Manage Alpha Energy, a specialized energy investment firm focused on acquiring producing mineral, royalty, and non-operated interests in Lower 48 assets
+
+**Last Energy**
+
+**Vice President, Commercial**
+
+*2024 – 2025*
+* Oversaw PPA origination, capital raising, and commercial activities driving Last Energy's growth in the nuclear energy sector
+* Led global commercial operations and raised over $80 million in funding
+* Advanced micro nuclear power projects across five countries including Poland, Romania, the Netherlands, and the UK
+
+**Director of Strategic Finance**
+
+*2022 – 2024*
+* Directed strategic finance initiatives for nuclear-as-a-service startup focused on powering data centers and industrial facilities
+* Represented Last Energy at COP28 and industry conferences including Datacloud USA
+
 **Novi Labs**
 
 **Technical Advisor**
 
-*January 2020 – Present*
+*January 2020 – 2021*
 * Technical Advisor to early-stage startup applying Machine Learning algorithms to increase accuracy and decrease time in technical workflows for companies operating or investing in the upstream oil and gas sector
 * Integral member of Product Planning team, lead development and design of new application features, back-end customer infrastructure and the addition of a new application, Data Engine, for processing customer data
-* Consulted with the Data Science team to develop novel approaches to a range of data analytics and machine learning problems and worked to expand Novi’s capabilities for rapid and interpretable A&D evaluations
-* Key member of Customer Success team coordinating efforts with top technical leads to ensure that models are fit for purpose and that customers are trained on how to build and leverage models within the product to suit their needs	
+* Consulted with the Data Science team to develop novel approaches to a range of data analytics and machine learning problems and worked to expand Novi's capabilities for rapid and interpretable A&D evaluations
+* Key member of Customer Success team coordinating efforts with top technical leads to ensure that models are fit for purpose and that customers are trained on how to build and leverage models within the product to suit their needs
 
 **Schaper International Petroleum Consultants, LLC**
 
